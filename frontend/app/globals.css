@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at top left, #EDE7F6 0, transparent 28%),
+              radial-gradient(circle at top right, #CAF0F8 0, transparent 30%),
+              linear-gradient(135deg, #FFF8EA 0%, #F2FFF7 50%, #F5FBFF 100%);
+  color: #1B4332;
+}
+
+input, select, textarea {
+  outline: none;
+}
